@@ -26,7 +26,7 @@ public class Calculatrice {
                     case "-": System.out.println(a - b); break;
                     case "*": System.out.println(a * b); break;
                     case "/":
-                        if (b == 0) System.out.println("Division par zéro impossible");
+                        if (b == 0) System.out.println("Division par zero impossible");
                         else System.out.println(a / b);
                         break;
                     case "%":
@@ -36,7 +36,7 @@ public class Calculatrice {
                     case "^":
     System.out.println(Math.pow(a, b));
     break;
-                    default: System.out.println("Opérateur inconnu (+ - * /)");
+                    default: System.out.println("Opérateur inconnu (+ - * / % ^)");
                 }
             } catch (NumberFormatException e) {
                 System.out.println("Nombre invalide");
