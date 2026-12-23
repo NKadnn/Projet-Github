@@ -33,6 +33,9 @@ public class Calculatrice {
                         if (b == 0) System.out.println("Modulo par zéro impossible");
                         else System.out.println(a % b);
                         break;
+                    case "^":
+    System.out.println(Math.pow(a, b));
+    break;
                     default: System.out.println("Opérateur inconnu (+ - * /)");
                 }
             } catch (NumberFormatException e) {
